@@ -1,12 +1,12 @@
 Province,ARIMA_ordre,ARIMA_MAE,ARIMA_RMSE,ARIMA_MAPE,Prophet_MAE,Prophet_RMSE,Prophet_MAPE,Meilleur_MAE,Meilleur_RMSE
-Canada,"(4, 1, 2)",0.527,0.565,8.0,0.304,0.365,4.47,Prophet,Prophet
-Alberta,"(4, 1, 2)",1.455,1.52,21.73,0.781,0.859,11.77,Prophet,Prophet
-Colombie-Britannique,"(4, 1, 4)",0.222,0.26,3.42,1.331,1.347,20.54,ARIMA,ARIMA
-Manitoba,"(2, 1, 2)",0.361,0.446,6.64,0.395,0.462,7.1,ARIMA,ARIMA
-Nouveau-Brunswick,"(2, 1, 4)",0.456,0.523,6.57,0.416,0.508,6.04,Prophet,Prophet
-Terre-Neuve-et-Labrador,"(3, 1, 3)",0.885,1.112,9.81,0.818,1.025,9.07,Prophet,Prophet
-Nouvelle-Écosse,"(4, 1, 3)",0.282,0.326,4.31,0.555,0.644,8.72,ARIMA,ARIMA
-Ontario,"(4, 0, 3)",0.3,0.381,4.2,0.564,0.678,7.42,ARIMA,ARIMA
-Île-du-Prince-Édouard,"(3, 1, 3)",0.642,0.795,8.61,0.507,0.692,6.52,Prophet,Prophet
-Québec,"(1, 1, 2)",0.439,0.491,8.15,0.709,0.773,12.59,ARIMA,ARIMA
-Saskatchewan,"(4, 0, 3)",0.935,1.008,15.79,0.419,0.498,7.03,Prophet,Prophet
+Canada,"(4, 1, 2)",0.163,0.194,2.45,0.241,0.28,3.61,ARIMA,ARIMA
+Alberta,"(2, 1, 2)",0.305,0.364,4.42,0.877,0.916,13.2,ARIMA,ARIMA
+Colombie-Britannique,"(4, 1, 4)",0.249,0.298,3.88,1.256,1.279,19.56,ARIMA,ARIMA
+Manitoba,"(2, 1, 2)",0.75,0.836,14.75,0.47,0.562,9.2,Prophet,Prophet
+Nouveau-Brunswick,"(3, 1, 4)",0.229,0.265,3.23,0.341,0.437,5.0,ARIMA,ARIMA
+Terre-Neuve-et-Labrador,"(3, 1, 3)",1.16,1.289,12.98,1.08,1.198,12.07,Prophet,Prophet
+Nouvelle-Écosse,"(4, 1, 3)",0.38,0.42,5.99,0.592,0.684,9.48,ARIMA,ARIMA
+Ontario,"(4, 0, 3)",0.253,0.299,3.49,0.408,0.516,5.45,ARIMA,ARIMA
+Île-du-Prince-Édouard,"(1, 1, 1)",0.652,0.751,9.15,0.321,0.412,4.49,Prophet,Prophet
+Québec,"(1, 1, 2)",0.3,0.395,5.14,0.747,0.803,13.11,ARIMA,ARIMA
+Saskatchewan,"(4, 0, 3)",0.433,0.501,7.33,0.429,0.505,7.2,Prophet,ARIMA
